@@ -1,0 +1,6 @@
+numpy
+pandas
+mediawikiapi
+chess
+lxml
+eco @git+https://github.com/CoachessAI/Encyclopaedia-of-Chess-Opening.git
